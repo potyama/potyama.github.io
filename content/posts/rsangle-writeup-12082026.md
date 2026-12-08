@@ -11,7 +11,7 @@ tags:
 
 # RSAngle
 
-この記事は[WOLF VILLAGE Advent Calendar 2026](https://qiita.com/advent-calendar/2026/wolf_village)の参加記事です。
+この記事は[WOLF VILLAGE Advent Calendar 2026](https://qiita.com/advent-calendar/2026/wolf_village)の2026年12月08日の記事です。
 
 ## 問題
 
