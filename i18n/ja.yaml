@@ -1,0 +1,5 @@
+article:
+  date: "公開日: {{ .Date }}"
+  reading_time:
+    one: "読了目安: {{ .Count }} 分"
+    other: "読了目安: {{ .Count }} 分"
