@@ -4,8 +4,6 @@ date: 2026-12-16T00:00:00+09:00
 draft: false
 ---
 
-この記事は[脆弱エンジニアの日常 Advent Calendar 2026](https://qiita.com/advent-calendar/2026/full-weak-engineer)の16日目の記事です。
-
 暗い話ですが、実は以前、抑うつ状態になってしまいました。
 つらいことばかりでしたが、それをきっかけに少しずつ自分の生活を見直すようになりました。
 
